@@ -1,0 +1,5 @@
+{
+  "name": "Calculatrice Simple",
+  "description": "Une calculatrice élégante avec support du mode sombre, permettant les opérations arithmétiques de base.",
+  "requestFramePermissions": []
+}
